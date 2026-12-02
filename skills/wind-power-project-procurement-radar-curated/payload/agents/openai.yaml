@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "风电项目招投标商机雷达  【精选】"
+display_name_en: "Wind Power Project Procurement Radar Curated"
+short_description: "精选风电场建设、机组采购、集电送出、并网及运维改造商机"
+description: "查询风电项目招采线索，按明确风电项目和采购活动证据精选陆上与海上建设、整机设备、基础吊装、集电送出、升压并网及运维技改机会，并区分泛新能源、普通风机风扇、纯光伏及无采购活动公告；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $wind-power-project-procurement-radar-curated 查询精选风电项目商机，并保留陆海类型、装机容量、机组范围、基础吊装、集电送出、并网和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天风电项目招投标商机，先看第1页。"
+  - "查山东海上风电机组、基础施工、吊装和海缆送出工程商机。"
+  - "分析近6个月风电项目中标线索，区分整机、土建、安装、送出和运维金额。"
+examples_en:
+  - "Find nationwide wind power project tenders from the past 30 days, starting with page one."
+  - "Find offshore wind turbine, foundation, installation and export cable opportunities in Shandong."
+  - "Analyze six months of wind project awards and separate turbine, civil, installation, grid and O&M amounts."
+interface:
+  display_name: "风电项目招投标商机雷达  【精选】"
+  short_description: "精选风电场建设、机组采购、集电送出、并网及运维改造商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $wind-power-project-procurement-radar-curated 查询精选风电项目商机。"
